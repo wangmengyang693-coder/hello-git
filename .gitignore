@@ -1,0 +1,9 @@
+# 依赖与产物
+node_modules/
+venv/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
